@@ -126,10 +126,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794715309,
-        "narHash": "sha256-awkBBs5ctFKgEYjpNGpi3t/VqF589n5EWfdinRb2gNI=",
+        "lastModified": 1794897420,
+        "narHash": "sha256-hMI9Xg+lxS8kbnxIxL/jPQn688dstoxQAcMEbCb1ax0=",
         "ref": "refs/heads/master",
-        "rev": "a1293da7dd8e497e08d26173f97e2976b36a31ea",
+        "rev": "5b76c5b8eec25fdbce4f43309b3ee10584374a26",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager"
@@ -282,10 +282,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794807983,
-        "narHash": "sha256-4cKko7qx9ocmB4RJjBQY1dcYk7M1iCdEfkcWxZzW6as=",
+        "lastModified": 1794900159,
+        "narHash": "sha256-pHUJiUV3oaORg/gTHvEB0bv6PQCP/UYhfDi7/mAhZJY=",
         "ref": "refs/heads/master",
-        "rev": "776d79fe9c3637c4ae66b44fec0bdef61c7681bf",
+        "rev": "77d3be10aec929935137107397308d512494f823",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-vscode-extensions"
@@ -329,10 +329,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1794826620,
-        "narHash": "sha256-2JgJIzYSZ0rkc7roNd7MRputoc2mLLwICOXi6VpcBhE=",
+        "lastModified": 1794942873,
+        "narHash": "sha256-EG5wPFj2HaOltG3ufzX/7pJ8PRFjPYsuzIEcCV+MW3s=",
         "ref": "master",
-        "rev": "5bf3cca61c3b49a08115a7ce2624f5b34bcfb224",
+        "rev": "45d1eb16ca8fe36cfef9e6256ed3c17012fa7d25",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nixos/nixpkgs"
@@ -388,10 +388,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794827672,
-        "narHash": "sha256-7CQ8L4d7eXMeDSAZv3RIqWb+Ic7+J+H/bExPLGoymxQ=",
+        "lastModified": 1794942724,
+        "narHash": "sha256-rROZrdnW8f4YbQWaq1uoZAY0+jCc/LMaczUWsYL1rUg=",
         "ref": "refs/heads/main",
-        "rev": "094e95444a71dcdf479c4e9db31e9c89fb68420a",
+        "rev": "8b5ac526faa16ad660f0243d7c0fe63d213f4581",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/NUR"
@@ -502,10 +502,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794624949,
-        "narHash": "sha256-3q/hxp/flW1PnV3Dx+H3p8kHGEHJ7251BqVMNsAAB9E=",
+        "lastModified": 1794866654,
+        "narHash": "sha256-Y28AMB8lyKjASdJ0BVsR2AqR1cUsVuo8RVVpzHoECho=",
         "ref": "refs/heads/master",
-        "rev": "11e5885d241743ff0193465d533b20e754bc3ce0",
+        "rev": "7c637afdccdf9bcf35c4a2d67b58a77c1fd843a4",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/Mic92/sops-nix"
