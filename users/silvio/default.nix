@@ -3,6 +3,7 @@
   booq.gui.xmonad.enable = true;
   booq.gui.river.enable = true;
   booq.gui.mangowm.enable = true;
+  booq.gui.safeeyes.enable = true;
   booq.vscodium.useBlack = true;
   booq.jujutsu.enable = true;
 
