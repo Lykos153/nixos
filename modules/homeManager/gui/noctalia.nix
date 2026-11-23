@@ -79,6 +79,7 @@ in {
       pasystray.enable = lib.mkForce false;
       gammastep.enable = lib.mkForce false;
       cbatticon.enable = lib.mkForce false;
+      caffeine.enable = lib.mkForce false;
     };
   };
 }
