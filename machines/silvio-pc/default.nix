@@ -21,6 +21,8 @@
     plasma.enable = true;
   };
 
+  services.displayManager.noctalia-greeter.enable = true;
+
   hardware.logitech.wireless.enable = true;
   programs.solaar.enable = true;
 

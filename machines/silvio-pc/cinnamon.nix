@@ -1,7 +1,7 @@
 {
   services.xserver = {
     displayManager.lightdm = {
-      enable = true;
+      enable = false;
       extraSeatDefaults = ''
         greeter-show-manual-login=true
         greeter-hide-users=false
