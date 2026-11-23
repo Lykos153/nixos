@@ -141,6 +141,7 @@
 "ctrl+print" = "spawn,noctalia msg screenshot-window"
 "super+c" = "spawn,noctalia msg panel-toggle clipboard"
 "pause" = "spawn,noctalia msg session lock"
+"ctrl+pause" = "spawn,noctalia msg session lock-and-suspend"
 
 [bind.default.conflict]
 "SUPER+r" = [
