@@ -15,6 +15,13 @@ in {
           (prev.dependencies or [])
           ++ prev.optional-dependencies.healthstats
           ++ prev.optional-dependencies.wayland;
+        postPatch = assert prev.version == "3.5.0";
+          (prev.postPatch or "")
+          + ''
+            substituteInPlace safeeyes/plugins/smartpause/ext_idle_notify.py \
+              --replace-fail "from pywayland.protocol.wayland.wl_seat import WlSeat" \
+                             "from pywayland.protocol.wayland import WlSeat"
+          '';
       });
     };
   };
