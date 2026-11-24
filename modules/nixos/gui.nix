@@ -10,10 +10,23 @@ in {
     enable = lib.mkEnableOption "gui";
   };
   config = lib.mkIf cfg.enable {
+    xdg.portal = {
+      enable = true;
+      wlr = {
+        enable = true;
+        settings.screencast = {
+          chooser_type = "simple";
+          chooser_cmd = "${pkgs.wlr-utils}/bin/wlr-chooser";
+        };
+      };
+    };
+
     programs.sway = {
       enable = true;
       wrapperFeatures.gtk = true;
     };
+
+    programs.mango.enable = true;
 
     # GTK themes.
     #See https://www.reddit.com/r/NixOS/comments/b255k5/home_manager_cannot_set_gnome_themes/
