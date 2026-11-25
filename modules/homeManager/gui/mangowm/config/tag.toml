@@ -1,4 +1,23 @@
 # tags rule
 [[rule.tag_rule]]
 id = "*"
-layout_name = "tile"
+layout_name = "dwindle"
+
+[[rule.tag_rule]]
+id = "*"
+# config.booq.gui.autorandr.setup.samsung_curved.criteria
+# monitor_name = "Samsung Electric Company C49J89x HNTR600175"
+monitor_make = "Samsung Electric Company"
+monitor_model = "C49J89x"
+monitor_serial = "HNTR600175"
+
+layout_name = "center_tile"
+
+[[rule.tag_rule]]
+id = "*"
+# config.booq.gui.autorandr.setup.bunq.criteria
+# monitor_name = "BNQ BenQ GL2450H 76H05996019"
+monitor_make = "BNQ"
+monitor_model = "BenQ GL2450H"
+monitor_serial = "76H05996019"
+layout_name = "dwindle"
