@@ -20,6 +20,24 @@ in {
         };
       };
     };
+    systemd.user.services.wlr-overlayd = {
+      description = "wlr-overlayd — overlay daemon for wlr-switcher and wlr-chooser (wlroots)";
+      documentation = ["https://github.com/sjourdois/wlr-utils"];
+
+      partOf = ["graphical-session.target"];
+      after = ["graphical-session.target"];
+      requisite = ["graphical-session.target"];
+      wantedBy = ["graphical-session.target"];
+
+      script = "${pkgs.wlr-utils}/bin/wlr-overlayd";
+
+      serviceConfig = {
+        Type = "simple";
+        SyslogIdentifier = "wlr-overlayd";
+        Restart = "on-failure";
+        RestartSec = "2";
+      };
+    };
 
     programs.sway = {
       enable = true;
