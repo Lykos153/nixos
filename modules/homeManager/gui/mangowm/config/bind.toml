@@ -77,8 +77,8 @@
 # "CTRL+Left" = "viewtoleft_have_client,0"
 # "SUPER+Right" = "viewtoright,0"
 # "CTRL+Right" = "viewtoright_have_client,0"
-"CTRL+SUPER+Left" = "tagtoleft,0"
-"CTRL+SUPER+Right" = "tagtoright,0"
+# "CTRL+SUPER+Left" = "tagtoleft,0"
+# "CTRL+SUPER+Right" = "tagtoright,0"
 "Super+1" = "view,1,0"
 "Super+2" = "view,2,0"
 "Super+3" = "view,3,0"
@@ -125,6 +125,10 @@
 "SUPER+Alt+Right" = "tagmon,right"
 "SUPER+Alt+Up" = "tagmon,up"
 "SUPER+Alt+Down" = "tagmon,down"
+"SUPER+Ctrl+Left" = "spawn, ~/.config/mango/scripts/move-tag.sh left"
+"SUPER+Ctrl+Right" = "spawn, ~/.config/mango/scripts/move-tag.sh right"
+"SUPER+Ctrl+Up" = "spawn, ~/.config/mango/scripts/move-tag.sh up"
+"SUPER+Ctrl+Down" = "spawn, ~/.config/mango/scripts/move-tag.sh down"
 
 # gaps
 "ALT+SHIFT+X" = "incgaps,1"
