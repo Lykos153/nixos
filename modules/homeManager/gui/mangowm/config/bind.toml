@@ -125,10 +125,10 @@
 "SUPER+Alt+Right" = "tagmon,right"
 "SUPER+Alt+Up" = "tagmon,up"
 "SUPER+Alt+Down" = "tagmon,down"
-"SUPER+Ctrl+Left" = "spawn, ~/.config/mango/scripts/move-tag.sh left"
-"SUPER+Ctrl+Right" = "spawn, ~/.config/mango/scripts/move-tag.sh right"
-"SUPER+Ctrl+Up" = "spawn, ~/.config/mango/scripts/move-tag.sh up"
-"SUPER+Ctrl+Down" = "spawn, ~/.config/mango/scripts/move-tag.sh down"
+"SUPER+Ctrl+Left" = "spawn, ~/.config/mango/scripts/move-and-swap-tag.sh left"
+"SUPER+Ctrl+Right" = "spawn, ~/.config/mango/scripts/move-and-swap-tag.sh right"
+"SUPER+Ctrl+Up" = "spawn, ~/.config/mango/scripts/move-and-swap-tag.sh up"
+"SUPER+Ctrl+Down" = "spawn, ~/.config/mango/scripts/move-and-swap-tag.sh down"
 
 # gaps
 "ALT+SHIFT+X" = "incgaps,1"
