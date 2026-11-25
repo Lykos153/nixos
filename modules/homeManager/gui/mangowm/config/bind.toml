@@ -64,8 +64,12 @@
 "Super+a" = "zoom,"
 
 # switch layout
-"CTRL+SUPER+i" = "setlayout,tile"
-"CTRL+SUPER+m" = "setlayout,center_tile"
+"CTRL+SUPER+z" = "setlayout,center_tile"
+"CTRL+SUPER+u" = "setlayout,tile"
+"CTRL+SUPER+i" = "setlayout,dwindle"
+"CTRL+SUPER+o" = "setlayout,monocle"
+"CTRL+SUPER+p" = "setlayout,vertical_tile"
+"CTRL+SUPER+udiaeresis" = "setlayout,scroller"
 "SUPER+n" = "switch_layout"
 
 # tag switch
