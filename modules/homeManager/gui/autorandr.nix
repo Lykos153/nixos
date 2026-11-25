@@ -5,7 +5,20 @@
   pkgs,
   ...
 }: let
-  setup = {
+  cfg = config.booq.gui.autorandr;
+  invert = x: 1 / x;
+  scale_to_transform = x: [
+    [(invert x) 0.0 0.0]
+    [0.0 (invert x) 0.0]
+    [0.0 0.0 1.0]
+  ];
+in {
+  options.booq.gui.autorandr = {
+    setup = lib.mkOption {};
+    profiles = lib.mkOption {};
+  };
+
+  config.booq.gui.autorandr.setup = {
     laptop = {
       # criteria = "BOE 0x08D6"; # <- why doesn't this work?
       criteria = "eDP-1";
@@ -59,7 +72,7 @@
       edid = "00ffffffffffff0026cd89610101010131200104a5351e783bcd35a65751a0250c5054b74f00714f818081c081009500b300d1c00101023a801871382d40582c45000f282100001e000000ff0031323131343234393136393037000000fd00324c555512010a202020202020000000fc00504c32343933480a202020202001d502031ff1461f12900403012309070783010000681a00000101304b00e200ca023a801871382d40582c45000f282100001e8c0ad08a20e02d10103e96000f2821000018011d007251d01e206e2855000f282100001e8c0ad090204031200c4055000f28210000182a4480a070382740302035000f282100001e00000000000029";
     };
   };
-  profiles = {
+  config.booq.gui.autorandr.profiles = {
     home-a = {
       samsung_curved = {
         enable = true;
@@ -266,17 +279,10 @@
     };
   };
 
-  invert = x: 1 / x;
-  scale_to_transform = x: [
-    [(invert x) 0.0 0.0]
-    [0.0 (invert x) 0.0]
-    [0.0 0.0 1.0]
-  ];
-in {
-  programs.autorandr.profiles = lib.pipe profiles [
+  config.programs.autorandr.profiles = lib.pipe cfg.profiles [
     (lib.mapAttrs
       (_: config: {
-        fingerprint = lib.pipe setup [
+        fingerprint = lib.pipe cfg.setup [
           (lib.filterAttrs (n: v: builtins.elem n (builtins.attrNames config) && v?edid))
           (lib.mapAttrs (_: v: v.edid))
         ];
@@ -284,10 +290,10 @@ in {
       }))
     (lib.filterAttrs (_: v: (builtins.attrNames v.fingerprint) == (builtins.attrNames v.config)))
   ];
-  services.kanshi.settings =
+  config.services.kanshi.settings =
     lib.foldlAttrs (
       acc: name: config: let
-        filteredSetup = (lib.filterAttrs (n: v: (builtins.elem n (builtins.attrNames config)) && v?criteria)) setup;
+        filteredSetup = (lib.filterAttrs (n: v: (builtins.elem n (builtins.attrNames config)) && v?criteria)) cfg.setup;
       in
         acc
         ++ lib.optional ((builtins.attrNames filteredSetup) == (builtins.attrNames config)) {
@@ -310,6 +316,6 @@ in {
           };
         }
     ) []
-    profiles;
+    cfg.profiles;
   # TODO: add shikane https://docs.rs/crate/shikane/latest#configuration
 }
