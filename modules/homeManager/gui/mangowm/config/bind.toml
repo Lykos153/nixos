@@ -49,7 +49,7 @@
 
 # scroller layout
 "ALT+e" = "set_proportion,1.0"
-"ALT+x" = "switch_proportion_preset,"
+# "ALT+x" = "switch_proportion_preset,"
 "alt+super+ctrl+Left" = "scroller_stack,left"
 "alt+super+ctrl+Right" = "scroller_stack,right"
 "alt+super+ctrl+Up" = "scroller_stack,up"
