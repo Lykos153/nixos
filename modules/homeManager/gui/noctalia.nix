@@ -64,6 +64,7 @@ in {
         };
         nightlight.enabled = true;
         shell.clipboard_auto_paste = "off";
+        control_center.calendar.show_week_numbers = true;
         widget = {
           clock.format = "%H:%M %e. %b %y (KW%V)";
           media = {
