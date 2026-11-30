@@ -50,6 +50,8 @@ in {
     programs.lazygit = {
       enable = true;
       settings = {
+        disableStartupPopups = true;
+        notARepository = "skip";
         git.overrideGpg = true;
         git.localBranchSortOrder = "recency";
         # git.remoteBranchSortOrder = "alphabetical";
