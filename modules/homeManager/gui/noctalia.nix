@@ -27,6 +27,7 @@ in {
             "clipboard"
             "network"
             "bluetooth"
+            "input_volume"
             "volume"
             "brightness"
             "battery"
@@ -35,7 +36,7 @@ in {
           ];
           position = "top";
           thickness = 25;
-          monitor."Samsung Electric Company C49J89x HNTR600175".margin_ends = "33%";
+          monitor."Samsung Electric Company C49J89x HNTR600175".margin_ends = "25%";
           monitor."eDP-1".position = "bottom";
         };
         idle = {
