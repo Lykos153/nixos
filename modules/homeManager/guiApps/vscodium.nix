@@ -12,8 +12,8 @@ in {
   config = lib.mkIf config.booq.gui.enable {
     programs.vscodium = {
       enable = true;
-      package = pkgs.vscodium;
       profiles.default = {
+        mutableUserSettings = true;
         userSettings = {
           "nix"."editor.tabSize" = 2;
           "alejandra.program" = "${pkgs.alejandra}/bin/alejandra";
