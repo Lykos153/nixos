@@ -40,6 +40,7 @@ in {
           monitor."eDP-1".position = "bottom";
         };
         idle = {
+          pre_action_fade_seconds = 30;
           behavior_order = [
             "lock"
             "screen-off"
