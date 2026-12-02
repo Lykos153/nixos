@@ -28,9 +28,6 @@
     nur.inputs.flake-parts.follows = "flake-parts";
     mynur.url = "git+https://github.com/Lykos153/nur-packages?shallow=1";
     mynur.inputs.nixpkgs.follows = "nixpkgs";
-    rofi-mum.url = "git+https://github.com/lykos153/rofi-mum?shallow=1";
-    rofi-mum.inputs.nixpkgs.follows = "nixpkgs";
-    rofi-mum.inputs.flake-parts.follows = "flake-parts";
     nix-vscode-extensions.url = "git+https://github.com/nix-community/nix-vscode-extensions?shallow=1";
     nix-vscode-extensions.inputs.nixpkgs.follows = "nixpkgs";
     yk8s-nu = {
@@ -70,7 +67,6 @@
         overlays = {
           nur = inputs.nur.overlays.default;
           mynur = inputs.mynur.overlay;
-          rofi-mum = inputs.rofi-mum.overlays.default;
           nix-vscode-extensions = inputs.nix-vscode-extensions.overlays.default;
           json2nix = inputs.json2nix.overlays.default;
           linuxes = (

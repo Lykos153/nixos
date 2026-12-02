@@ -64,26 +64,28 @@ in {
           };
         });
       in {
-        "Tools.hs" = pkgs.writeText "Tools.hs" ''
-          module Tools where
-          dmenu = "${pkgs.rofi}/bin/rofi -show drun"
-          terminal = "${pkgs.alacritty}/bin/alacritty"
+        "Tools.hs" = pkgs.writeText "Tools.hs" (''
+            module Tools where
+            dmenu = "${pkgs.rofi}/bin/rofi -show drun"
+            terminal = "${pkgs.alacritty}/bin/alacritty"
 
-          -- Screenshots
-          screenshot_full = "${screenshot}/bin/screenshot"
-          screenshot_selection = "${screenshot}/bin/screenshot selection"
+            -- Screenshots
+            screenshot_full = "${screenshot}/bin/screenshot"
+            screenshot_selection = "${screenshot}/bin/screenshot selection"
 
-          lock = "${pkgs.systemd}/bin/loginctl lock-session"
-          clipboard = "${pkgs.clipmenu}/bin/clipmenu -b -i"
+            lock = "${pkgs.systemd}/bin/loginctl lock-session"
+            clipboard = "${pkgs.clipmenu}/bin/clipmenu -b -i"
 
-          -- PTT
-          toggle_mute = "${toggle-mute}/bin/toggle-mute";
+            -- PTT
+            toggle_mute = "${toggle-mute}/bin/toggle-mute";
 
-          rofi_bluetooth = "${pkgs.rofi-bluetooth}/bin/rofi-bluetooth -i";
-          rofi_pulse_select = "${rofi-pulse-select}/bin/rofi-pulse-select";
-          rofi_mum = "${pkgs.rofi-mum}/bin/rofi-mum";
-          pactl = "${pkgs.pulseaudio}/bin/pactl";
-        '';
+            rofi_bluetooth = "${pkgs.rofi-bluetooth}/bin/rofi-bluetooth -i";
+            rofi_pulse_select = "${rofi-pulse-select}/bin/rofi-pulse-select";
+            pactl = "${pkgs.pulseaudio}/bin/pactl";
+          ''
+          + (lib.optionalString (pkgs ? rofi-mum) ''
+            rofi_mum = "${pkgs.rofi-mum}/bin/rofi-mum";
+          ''));
         "PerScreenRatio.hs" = ./PerScreenRatio.hs;
       };
     };

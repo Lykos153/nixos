@@ -423,30 +423,6 @@
         "url": "https://github.com/tomberek/-"
       }
     },
-    "rofi-mum": {
-      "inputs": {
-        "flake-parts": [
-          "flake-parts"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1744635787,
-        "narHash": "sha256-e99xdjMM+Fffxe1QgyTzzxqD8a2A8XEsmEPw/tefOz8=",
-        "ref": "refs/heads/main",
-        "rev": "bad606f7dff2fd48c9d8a94f33e6fd1286ebde4e",
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/lykos153/rofi-mum"
-      },
-      "original": {
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/lykos153/rofi-mum"
-      }
-    },
     "root": {
       "inputs": {
         "colmena-flake": "colmena-flake",
@@ -467,7 +443,6 @@
         "nixpkgs-river": "nixpkgs-river",
         "nur": "nur",
         "p": "p",
-        "rofi-mum": "rofi-mum",
         "sops-nix": "sops-nix",
         "yk8s-nu": "yk8s-nu"
       }
