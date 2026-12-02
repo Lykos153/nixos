@@ -15,7 +15,7 @@
     impermanence.persistRoot = "/nix/persist";
     audio.backend = "pipewire";
     nix-ld.enable = true;
-    lix.enable = true;
+    lix.enable = false; # does not support shallow clones
     networking.networkmanager = true;
 
     gnome.enable = false;
