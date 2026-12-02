@@ -39,6 +39,7 @@ in {
       sysstat
       nvme-cli
       smartmontools
+      nh
     ];
   };
 }
