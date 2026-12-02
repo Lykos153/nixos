@@ -70,7 +70,6 @@ in {
         services.polkit-1.u2fAuth = true;
         # services.sshd.u2fAuth = false;
         # services.login.u2fAuth = false;
-        # services.swaylock.u2fAuth = false;
       };
       environment.etc."${keyfile}".source = cfg.keyfile;
     };

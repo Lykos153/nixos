@@ -25,9 +25,5 @@
       blueman-applet.enable = true;
       pasystray.enable = true;
     };
-
-    home.sessionVariables = lib.mkIf config.booq.gui.sway.enable {
-      # MOZ_ENABLE_WAYLAND = "1"; not yet, because of https://github.com/swaywm/wlroots/issues/3189
-    };
   };
 }

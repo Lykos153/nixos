@@ -1,5 +1,4 @@
 {
-  booq.gui.sway.enable = false;
   booq.gui.xmonad.enable = true;
   booq.gui.river.enable = true;
   booq.gui.mangowm.enable = true;
@@ -14,7 +13,6 @@
 
   imports = [
     ./mail.nix
-    ./sway
     ./sops.nix
     ./nushell.nix
   ];

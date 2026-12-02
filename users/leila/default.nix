@@ -2,7 +2,6 @@
   booq.full.enable = true;
 
   booq.gui.enable = true;
-  booq.gui.sway.enable = false;
   booq.gui.xmonad.enable = false;
 
   programs.git.settings.user.email = "leila@booq.org";
@@ -53,10 +52,6 @@
   ];
 
   imports = [
-    ./sway.nix
-    ./waybar.nix
-    ./sway.nix
-    ./autostart.nix
     ./default-apps.nix
     ./state-version.nix
   ];

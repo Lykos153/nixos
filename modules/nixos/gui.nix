@@ -39,11 +39,6 @@ in {
       };
     };
 
-    programs.sway = {
-      enable = true;
-      wrapperFeatures.gtk = true;
-    };
-
     programs.mango.enable = true;
 
     # GTK themes.
