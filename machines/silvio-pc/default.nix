@@ -10,6 +10,7 @@
     dotool.users = ["silvio" "sa"];
     securityKeys.enable = true;
     gaming.enable = true;
+    gaming.steamFrameSupport = true;
     impermanence.enable = true;
     impermanence.persistRoot = "/nix/persist";
     audio.backend = "pipewire";

@@ -18,6 +18,7 @@
   booq.full.enable = true;
   booq.sops.enable = false;
   booq.gaming.enable = true;
+  booq.gaming.steamFrameSupport = true;
   booq.audio.backend = "pipewire";
   booq.networking.networkmanager = true;
   environment.systemPackages = with pkgs; [
