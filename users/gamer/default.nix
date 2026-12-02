@@ -8,8 +8,13 @@
   };
   home.packages = with pkgs; [
     discord
+
+    # elite dangerous
     min-ed-launcher
-    ed-odyssey-materials-helper
+    # ed-odyssey-materials-helper # has been dropped
+    # edhm-ui
+    edmarketconnector
+
   ];
   booq.lib.allowUnfreePackages = ["discord" "discord-unwrapped"];
 }
