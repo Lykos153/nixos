@@ -30,10 +30,6 @@
     mynur.inputs.nixpkgs.follows = "nixpkgs";
     nix-vscode-extensions.url = "git+https://github.com/nix-community/nix-vscode-extensions?shallow=1";
     nix-vscode-extensions.inputs.nixpkgs.follows = "nixpkgs";
-    yk8s-nu = {
-      url = "gitlab:lykos153/yk8s-nu";
-      flake = false;
-    };
     desec-nu.url = "git+https://codeberg.org/lykos153/desec-nu.git?shallow=1";
     json2nix.url = "git+https://github.com/cloudandheat/json2nix?shallow=1";
     json2nix.inputs.nixpkgs.follows = "nixpkgs";
@@ -78,12 +74,6 @@
             # Add packages from flake inputs to pkgs
             final: prev: {
               inherit (self.packages.${prev.system}) cb yamldiff semplicita kwm;
-              repos = {
-                inherit
-                  (inputs)
-                  yk8s-nu
-                  ;
-              };
             }
           );
         };

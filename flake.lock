@@ -443,8 +443,7 @@
         "nixpkgs-river": "nixpkgs-river",
         "nur": "nur",
         "p": "p",
-        "sops-nix": "sops-nix",
-        "yk8s-nu": "yk8s-nu"
+        "sops-nix": "sops-nix"
       }
     },
     "scenefx": {
@@ -525,22 +524,6 @@
         "owner": "numtide",
         "repo": "treefmt-nix",
         "type": "github"
-      }
-    },
-    "yk8s-nu": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1761836893,
-        "narHash": "sha256-zz2+OnpLHcx1FauOel1hvU1WHTdRvy9BI2q6ax8ficc=",
-        "owner": "lykos153",
-        "repo": "yk8s-nu",
-        "rev": "f36670f83907d20127fadd42f5b28ab1e08a722c",
-        "type": "gitlab"
-      },
-      "original": {
-        "owner": "lykos153",
-        "repo": "yk8s-nu",
-        "type": "gitlab"
       }
     }
   },
