@@ -8,6 +8,7 @@
 in {
   options.booq.gui.mangowm.enable = lib.mkEnableOption "mangowm";
   config = lib.mkIf cfg.enable {
+    booq.gui.enable = true;
     booq.gui.wayland.enable = true;
     wayland.windowManager.mango = {
       enable = true;
