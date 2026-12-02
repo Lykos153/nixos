@@ -9,9 +9,7 @@ with builtins; {
     map (n: "${./.}/${n}") (filter (n: lib.hasSuffix ".nix" n && n != "default.nix") (attrNames (readDir ./.)));
   config = lib.mkIf config.booq.gui.enable {
     home.packages = with pkgs; [
-      gajim
       element-desktop
-      fractal
       pavucontrol
       libreoffice
       nomacs
