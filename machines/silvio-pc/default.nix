@@ -22,6 +22,9 @@
     plasma.enable = true;
   };
 
+  # as long as /nix/store has data_replicas=1 or until https://github.com/koverstreet/bcachefs-tools/issues/1072 is resolved
+  nix.settings.auto-optimise-store = lib.mkForce false;
+
   services.displayManager.noctalia-greeter.enable = true;
 
   hardware.logitech.wireless.enable = true;
