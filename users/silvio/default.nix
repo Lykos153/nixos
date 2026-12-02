@@ -1,6 +1,6 @@
 {
-  booq.gui.xmonad.enable = true;
-  booq.gui.river.enable = true;
+  booq.gui.xmonad.enable = false;
+  booq.gui.river.enable = false;
   booq.gui.mangowm.enable = true;
   booq.gui.safeeyes.enable = true;
   booq.vscodium.useBlack = true;
