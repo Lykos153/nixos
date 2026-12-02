@@ -25,5 +25,11 @@ in {
     xdg.configFile = lib.mkIf (config.booq.mutableFlakeDir != null) {
       "mango".source = config.lib.file.mkOutOfStoreSymlink "${config.booq.mutableFlakeDir}/modules/homeManager/gui/mangowm/config";
     };
+    home.packages = with pkgs; [
+      rofi
+      libnotify
+      foot
+      wlr-utils
+    ];
   };
 }
