@@ -7,36 +7,24 @@
 with builtins; {
   imports =
     map (n: "${./.}/${n}") (filter (n: lib.hasSuffix ".nix" n && n != "default.nix") (attrNames (readDir ./.)));
-  config = let
-    okular-x11 = pkgs.symlinkJoin {
-      name = "okular";
-      paths = [pkgs.kdePackages.okular];
-      buildInputs = [pkgs.makeWrapper];
-      # force okular to use xwayland, because of https://github.com/swaywm/sway/issues/4973
-      postBuild = ''
-        wrapProgram $out/bin/okular \
-          --set QT_QPA_PLATFORM xcb
-      '';
+  config = lib.mkIf config.booq.gui.enable {
+    home.packages = with pkgs; [
+      gajim
+      element-desktop
+      fractal
+      pavucontrol
+      libreoffice
+      nomacs
+      kdePackages.okular
+      vlc
+      system-config-printer
+      wireshark
+      cb
+      feh
+    ];
+    xdg.mimeApps.defaultApplications = {
+      "application/pdf" = "okularApplication_pdf.desktop";
+      "inode/directory" = "thunar.desktop";
     };
-  in
-    lib.mkIf config.booq.gui.enable {
-      home.packages = with pkgs; [
-        gajim
-        element-desktop
-        fractal
-        pavucontrol
-        libreoffice
-        nomacs
-        okular-x11
-        vlc
-        system-config-printer
-        wireshark
-        cb
-        feh
-      ];
-      xdg.mimeApps.defaultApplications = {
-        "application/pdf" = "okularApplication_pdf.desktop";
-        "inode/directory" = "thunar.desktop";
-      };
-    };
+  };
 }
