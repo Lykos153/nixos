@@ -2,9 +2,16 @@
   config,
   lib,
   pkgs,
+  utils,
   ...
 }: {
   # boot.kernelPackages = lib.mkForce (pkgs.linuxPackagesFor pkgs.linux_bcachefs);
+
+  # prompt for password after early modeset
+  boot.initrd.systemd.services."unlock-bcachefs-${utils.escapeSystemdPath "/bcachefs"}" = {
+    requires = ["systemd-modules-load.service"];
+    after = ["systemd-modules-load.service"];
+  };
 
   fileSystems."/bcachefs" = {
     device = "UUID=677cf0a7-1abe-4ce3-876c-2ca63301229d";
