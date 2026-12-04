@@ -54,7 +54,7 @@ in {
       rsynca = "rsync -avPhL --append";
       dd = "dd status=progress";
 
-      findnix = "nix search nixpkgs";
+      findnix = "nh search --fields attr_name,description";
 
       suspend = "systemctl -i suspend";
       hibernate = "systemctl -i hibernate";
