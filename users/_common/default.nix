@@ -19,7 +19,7 @@
     enable = true;
     nix-direnv.enable = true;
   };
-  services.gnome-keyring.enable = true;
+  services.gnome-keyring.enable = false;
 
   programs.bat = {
     enable = true;

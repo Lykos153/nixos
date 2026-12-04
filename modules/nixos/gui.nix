@@ -47,7 +47,12 @@ in {
 
     services.tumbler.enable = true;
     # https://unix.stackexchange.com/questions/344402/how-to-unlock-gnome-keyring-automatically-in-nixos
-    services.gnome.gnome-keyring.enable = true;
+    services.gnome.gnome-keyring.enable = false;
+
+    # maybe needed for pass-secret-service?
+    # systemd.tmpfiles.rules = [
+    #   "L+ /var/lib/dbus/machine-id - - - - /etc/machine-id"
+    # ];
 
     environment.pathsToLink = ["/libexec"]; # links /libexec from derivations to /run/current-system/sw
     services.xserver.displayManager.startx.enable = true;

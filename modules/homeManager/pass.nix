@@ -21,7 +21,7 @@ in {
       settings.PASSWORD_STORE_DIR = "${config.xdg.dataHome}/password-store";
     };
     services.pass-secret-service = {
-      enable = false;
+      enable = true;
       storePath = defaultStore;
     };
 
