@@ -10,7 +10,6 @@
   imports = [
     ./users
   ];
-  booq.networking.sopsFile = ./secrets.yaml;
 
   nix.settings.trusted-public-keys = [
     "silvio-pc-2:uEEO7zQ5cjsERT0AlNvCnCEgg8h3JivVa1OevxriCzw=#"

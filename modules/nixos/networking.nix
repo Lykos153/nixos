@@ -9,7 +9,7 @@ in {
   options.booq.networking = {
     enable = lib.mkEnableOption "Networking";
     sopsFile = lib.mkOption {
-      type = lib.types.path;
+      type = with lib.types; nullOr path;
     };
     networkmanager = lib.mkEnableOption "NetworkManager";
   };
@@ -57,7 +57,7 @@ in {
           }
           // (
             lib.optionalAttrs (options ? "sops") {
-              sops.secrets = lib.optionalAttrs config.booq.sops.enable {
+              sops.secrets = lib.optionalAttrs (config.booq.sops.enable && cfg.sopsFile != null) {
                 "wpa_supplicant.conf" = {
                   path = "/etc/wpa_supplicant.conf";
                   inherit (cfg) sopsFile;
