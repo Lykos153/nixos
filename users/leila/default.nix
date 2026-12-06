@@ -1,8 +1,13 @@
-{pkgs, ...}: {
+{
+  lib,
+  pkgs,
+  ...
+}: {
   booq.full.enable = true;
 
   booq.gui.enable = true;
   booq.gui.xmonad.enable = false;
+  booq.pass.enable = lib.mkForce false;
 
   programs.git.settings.user.email = "leila@booq.org";
   programs.git.settings.user.name = "Leila Höll";
