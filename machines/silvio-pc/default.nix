@@ -49,7 +49,6 @@
     ./cinnamon.nix
     ./steam-library.nix
     ./disko.nix
-    ./ddns
     ./bootloader.nix
     ./services.nix
     ./virtualisation.nix
