@@ -43,10 +43,10 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796052105,
-        "narHash": "sha256-1hXBJnvuUoOtam7EEl9yuUKBxwp3bMKYP1+oHBIFiFE=",
+        "lastModified": 1796523136,
+        "narHash": "sha256-b1ns12d6cTzX8H8xcX1c7NNoJmoK65LyuE1RDDFVOMM=",
         "ref": "refs/heads/master",
-        "rev": "0f29361cbbabeca702dcde635fefd38bec6bef76",
+        "rev": "0148cb18c0952201a792f2b75cacb4fe18f0e9de",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-direnv"
@@ -64,10 +64,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796026689,
-        "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+        "lastModified": 1796912355,
+        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
         "ref": "refs/heads/master",
-        "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/disko"
@@ -126,10 +126,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796230872,
-        "narHash": "sha256-9a7gXi6n3D0sDrTLAxe7nPuGnORAJLEUD5RdYAnQaIs=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "ref": "refs/heads/master",
-        "rev": "143473a3f5ea6e53c3b3160ea2fa1bf0d57c2440",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager"
@@ -172,10 +172,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1777898154,
-        "narHash": "sha256-3u6Z8kFlz3j/Lu0/GN7muFOnEr8Hfg1XPhMN4SQe1Dg=",
+        "lastModified": 1796393191,
+        "narHash": "sha256-UJH7jsNk+noza316Zp6HpnoF1zNbQgLvy99MnBNtbes=",
         "ref": "refs/heads/main",
-        "rev": "9f6b36d6ca044a21dfab889d903c81d7d8c249c8",
+        "rev": "2abcd009e0016128b88a51d214f49b329144a003",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/cloudandheat/json2nix"
@@ -197,11 +197,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1796203048,
-        "narHash": "sha256-GQWfHsnirP4n8zxer7shXqH7TLmS8Qw9mkO71gCFxTE=",
+        "lastModified": 1797064417,
+        "narHash": "sha256-pjtjnDwoSTVmv4EzAtPgI8MGiVK3Agkx0cdj4fLx5PY=",
         "ref": "refs/heads/main",
-        "rev": "7489df105e834e80b5a58d3bb90b86ac39d0236d",
-        "revCount": 2421,
+        "rev": "fa5979c7aa6b95cde32af54d9c70e91c0035b732",
+        "revCount": 2456,
         "shallow": false,
         "type": "git",
         "url": "https://github.com/mangowm/mango.git"
@@ -261,10 +261,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796022594,
-        "narHash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4=",
+        "lastModified": 1796554698,
+        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
         "ref": "refs/heads/main",
-        "rev": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
+        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-index-database"
@@ -282,10 +282,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796138300,
-        "narHash": "sha256-PLFtb2eZqYvwYIb0sXAyLPIrbpVUN7zndsueNHTwzFk=",
+        "lastModified": 1797085304,
+        "narHash": "sha256-610q1xEx3qhA7zS9fHoA6fFZYQXsH7Z+xQqKq8WFIiw=",
         "ref": "refs/heads/master",
-        "rev": "a18ae486875d6fba71c9b13445c5814f8ae1ec83",
+        "rev": "7ad8230bdaaf3d3b832006b679c01c127a4754df",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-vscode-extensions"
@@ -329,10 +329,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1796238006,
-        "narHash": "sha256-2rm2f6Lza8OtV5QVqHGD81NvoFk8kV7dieogcLTtvyk=",
+        "lastModified": 1797097883,
+        "narHash": "sha256-Q6av164U4OYAXitBxZWaV+C6nAK4mSfwZBRoYAztGNU=",
         "ref": "master",
-        "rev": "86c6c4c083e16f0e4cb66c72607a89bc53f99696",
+        "rev": "1d4c20600f67fc8d2bf87935247bdb7cd0cd5959",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nixos/nixpkgs"
@@ -363,10 +363,10 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "ref": "nixos-unstable",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nixos/nixpkgs"
@@ -388,10 +388,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796233999,
-        "narHash": "sha256-RSI5A7wuSnY7ul8JsTbwsGyIKi7qqhAWNjSzaGdAL7o=",
+        "lastModified": 1797095249,
+        "narHash": "sha256-7Lo2yw+09NTBMCUcBduEM/g/0rfVtj1gyOBXCGlotDw=",
         "ref": "refs/heads/main",
-        "rev": "520b10b20d0c55446d4d7401985461def6d6b810",
+        "rev": "78e3a3477980daa0fc405ace017a2cc42598cd57",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/NUR"
@@ -476,10 +476,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795471345,
-        "narHash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
         "ref": "refs/heads/master",
-        "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/Mic92/sops-nix"
