@@ -46,7 +46,7 @@ in {
       leila = {
         uid = 1002;
         isNormalUser = true;
-        shell = pkgs.zsh;
+        shell = pkgs.nushell;
         packages = with pkgs; [
         ];
       };
