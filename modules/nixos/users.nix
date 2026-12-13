@@ -61,6 +61,7 @@ in {
     };
   in {
     programs.zsh.enable = true;
+    programs.nushell.enable = true;
     users.users =
       {
         root.shell = pkgs.zsh;
