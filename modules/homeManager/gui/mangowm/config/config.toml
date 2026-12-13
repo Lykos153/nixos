@@ -98,6 +98,7 @@ cursor_theme = "Bibata-Modern-Ice"
 cursor_hide_timeout = 0
 drag_tile_to_tile = 1
 single_scratchpad = 1
+enable_border_resize = 0
 
 # keyboard
 repeat_rate = 25
