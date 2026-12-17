@@ -43,10 +43,10 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796523136,
-        "narHash": "sha256-b1ns12d6cTzX8H8xcX1c7NNoJmoK65LyuE1RDDFVOMM=",
+        "lastModified": 1797127682,
+        "narHash": "sha256-2NCFiwfK6RR/D7nKdVvkUKIsH/6QO98LPyqSjfg2jVg=",
         "ref": "refs/heads/master",
-        "rev": "0148cb18c0952201a792f2b75cacb4fe18f0e9de",
+        "rev": "f60cfa9cb98ec7bb49b09e622c8b9df750627491",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-direnv"
@@ -64,10 +64,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796912355,
-        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
+        "lastModified": 1797487853,
+        "narHash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc=",
         "ref": "refs/heads/master",
-        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
+        "rev": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/disko"
@@ -126,10 +126,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797038586,
-        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
+        "lastModified": 1797414674,
+        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
         "ref": "refs/heads/master",
-        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
+        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager"
@@ -197,11 +197,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1797064417,
-        "narHash": "sha256-pjtjnDwoSTVmv4EzAtPgI8MGiVK3Agkx0cdj4fLx5PY=",
+        "lastModified": 1797504071,
+        "narHash": "sha256-65iNidFjwpyxrh/kAY8yjySWYyVX55TDijlL27MXCCc=",
         "ref": "refs/heads/main",
-        "rev": "fa5979c7aa6b95cde32af54d9c70e91c0035b732",
-        "revCount": 2456,
+        "rev": "4db4d714e1cdf0f6e1dbe5852b7ce045c9fceb9d",
+        "revCount": 2469,
         "shallow": false,
         "type": "git",
         "url": "https://github.com/mangowm/mango.git"
@@ -261,10 +261,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796554698,
-        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
+        "lastModified": 1797180189,
+        "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
         "ref": "refs/heads/main",
-        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
+        "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-index-database"
@@ -282,10 +282,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797085304,
-        "narHash": "sha256-610q1xEx3qhA7zS9fHoA6fFZYQXsH7Z+xQqKq8WFIiw=",
+        "lastModified": 1797484970,
+        "narHash": "sha256-eknFKi6LqWDaq52TxazK0S2f/YpR4WhgwlwjM47gI1A=",
         "ref": "refs/heads/master",
-        "rev": "7ad8230bdaaf3d3b832006b679c01c127a4754df",
+        "rev": "736221d5941a233b0e7b7490846b73a6fd57df41",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/nix-vscode-extensions"
@@ -329,10 +329,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1797097883,
-        "narHash": "sha256-Q6av164U4OYAXitBxZWaV+C6nAK4mSfwZBRoYAztGNU=",
+        "lastModified": 1797518032,
+        "narHash": "sha256-l4aMHFAP3XDmaRLjEeq++qcUGUxrcw8X1ZOuHM/pTjM=",
         "ref": "master",
-        "rev": "1d4c20600f67fc8d2bf87935247bdb7cd0cd5959",
+        "rev": "ddd30a52d9af3accbbe26d57c83f0f31b58a6b06",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nixos/nixpkgs"
@@ -363,10 +363,10 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "ref": "nixos-unstable",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nixos/nixpkgs"
@@ -388,10 +388,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797095249,
-        "narHash": "sha256-7Lo2yw+09NTBMCUcBduEM/g/0rfVtj1gyOBXCGlotDw=",
+        "lastModified": 1797518285,
+        "narHash": "sha256-AMau9rr8wHtIfoDewkr/Pg2KYD5NPfP6go2tz7Xqab4=",
         "ref": "refs/heads/main",
-        "rev": "78e3a3477980daa0fc405ace017a2cc42598cd57",
+        "rev": "117fb031c8320ad2e2c7769a86f31c199c604377",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/NUR"
