@@ -13,6 +13,9 @@ in {
     wayland.windowManager.mango = {
       enable = true;
       package = pkgs.mango;
+      settings = {
+        source = ["./config.toml"];
+      };
     };
     booq.gui.noctalia.enable = true;
     programs.noctalia.settings = {
@@ -23,9 +26,17 @@ in {
       dock.shadow = false;
       shell.panel.shadow = false;
     };
-    xdg.configFile = lib.mkIf (config.booq.mutableFlakeDir != null) {
-      "mango".source = config.lib.file.mkOutOfStoreSymlink "${config.booq.mutableFlakeDir}/modules/homeManager/gui/mangowm/config";
-    };
+    xdg.configFile = lib.mapAttrs' (n: _: {
+      name = "mango/${n}";
+      value = {
+        source =
+          if config.booq.mutableFlakeDir != null
+          then
+            config.lib.file.mkOutOfStoreSymlink
+            "${config.booq.mutableFlakeDir}/modules/homeManager/gui/mangowm/config/${n}"
+          else ./config + "/${n}";
+      };
+    }) (lib.readDir ./config);
     home.packages = with pkgs; [
       rofi
       libnotify
