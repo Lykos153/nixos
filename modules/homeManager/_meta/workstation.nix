@@ -18,7 +18,7 @@ in {
     pass.enable = true;
     ranger.enable = true;
     ssh.enable = true;
-    taskwarrior.enable = true;
+    taskwarrior.enable = false;
     zellij.enable = true;
 
     firefox.enable = true;
